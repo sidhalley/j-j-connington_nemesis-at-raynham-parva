@@ -35,3 +35,16 @@ figcaption{
 	text-align: center;
 }
 /* end figure (frontispiece)  */
+
+/* begin notice-board */
+#chapter-13 blockquote:nth-of-type(1) {
+    font-variant: small-caps;
+}
+/* end notice-board */
+
+/* begin coded telegrams */
+.telegram{ 
+	font-variant: all-small-caps; 
+	}
+/* end coded telegrams */
+
