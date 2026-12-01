@@ -48,3 +48,38 @@ figcaption{
 	}
 /* end coded telegrams */
 
+/* begin letter */
+[epub|type~="z3998:salutation"] + p{
+	text-indent: 0;
+}
+
+p[epub|type~="z3998:salutation"]{
+	font-variant: small-caps;
+}
+
+[epub|type~="z3998:signature"]{
+	font-variant: small-caps;
+}
+/* end letter */
+
+/* begin embedded numbered list */
+#chapter-20 ol { 
+	counter-reset: ctnum; 
+	list-style: none;
+}  
+
+#chapter-20 ol li { 
+	counter-increment: ctnum; 
+}  
+
+#chapter-20 ol li::before { 
+	content: '“' counter(ctnum) '. '; 
+}
+
+#chapter-20 ol li p {
+	display: inline;  
+	margin: 0;
+}
+/* end embedded numbered list */
+
+
