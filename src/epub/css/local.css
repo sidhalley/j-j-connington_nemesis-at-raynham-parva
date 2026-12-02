@@ -6,7 +6,7 @@ footer{
 	text-align: right;
 }
 
-/* begin figure (frontispiece)  */
+/* begin figure (frontispiece) */
 [epub|type~="z3998:frontispiece"] img{
 	max-height: 100vh;
 }
@@ -34,18 +34,18 @@ figcaption{
 	margin: 1em;
 	text-align: center;
 }
-/* end figure (frontispiece)  */
+/* end figure (frontispiece) */
 
 /* begin notice-board */
-#chapter-13 blockquote:nth-of-type(1) {
-    font-variant: small-caps;
+#chapter-13 blockquote:nth-of-type(1){
+	font-variant: small-caps;
 }
 /* end notice-board */
 
 /* begin coded telegrams */
-.telegram{ 
-	font-variant: all-small-caps; 
-	}
+.telegram{
+	font-variant: all-small-caps;
+}
 /* end coded telegrams */
 
 /* begin letter */
@@ -63,23 +63,21 @@ p[epub|type~="z3998:salutation"]{
 /* end letter */
 
 /* begin embedded numbered list */
-#chapter-20 ol { 
-	counter-reset: ctnum; 
+#chapter-20 ol{
+	counter-reset: ctnum;
 	list-style: none;
-}  
-
-#chapter-20 ol li { 
-	counter-increment: ctnum; 
-}  
-
-#chapter-20 ol li::before { 
-	content: '“' counter(ctnum) '. '; 
 }
 
-#chapter-20 ol li p {
-	display: inline;  
+#chapter-20 ol li{
+	counter-increment: ctnum;
+}
+
+#chapter-20 ol li::before{
+	content: "“" counter(ctnum) ". ";
+}
+
+#chapter-20 ol li p{
+	display: inline;
 	margin: 0;
 }
 /* end embedded numbered list */
-
-
