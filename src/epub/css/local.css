@@ -49,14 +49,6 @@ figcaption{
 /* end coded telegrams */
 
 /* begin letter */
-[epub|type~="z3998:salutation"] + p{
-	text-indent: 0;
-}
-
-p[epub|type~="z3998:salutation"]{
-	font-variant: small-caps;
-}
-
 [epub|type~="z3998:signature"]{
 	font-variant: small-caps;
 }
@@ -88,9 +80,9 @@ p[epub|type~="z3998:salutation"]{
 }
 
 /* to format secret agent designation 7-DH and car number plate */
+#chapter-4 b,
 #chapter-7 b,
 #chapter-8 b,
-#chapter-13 b,
-#chapter-14 b{
+#chapter-13 b{
 	text-transform: uppercase;
 }
