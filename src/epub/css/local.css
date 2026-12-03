@@ -81,3 +81,8 @@ p[epub|type~="z3998:salutation"]{
 	margin: 0;
 }
 /* end embedded numbered list */
+
+/* to capitalize secret agent designation 7-DH */
+b{
+	text-transform: uppercase;
+}
