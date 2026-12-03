@@ -88,7 +88,10 @@ p[epub|type~="z3998:salutation"]{
 }
 
 /* to format secret agent designation 7-DH and car number plate */
-b{
+#chapter-7 b,
+#chapter-8 b,
+#chapter-13 b,
+#chapter-14 b{
 	text-transform: uppercase;
 }
 #chapter-7 b:first-of-type{
