@@ -94,6 +94,3 @@ p[epub|type~="z3998:salutation"]{
 #chapter-14 b{
 	text-transform: uppercase;
 }
-#chapter-7 b:first-of-type{
-	font-weight: bold;
-}

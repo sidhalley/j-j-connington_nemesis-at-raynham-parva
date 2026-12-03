@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<se-lint-ignore>
+	<file path="chapter-7.xhtml">
+		<ignore code="s-023">
+			<line>10</line>
+			<reason>7-DH is secret agent designation like 007.</reason>
+		</ignore>
+	</file>
+</se-lint-ignore>
