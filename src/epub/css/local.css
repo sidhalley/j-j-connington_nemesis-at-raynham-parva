@@ -82,6 +82,11 @@ p[epub|type~="z3998:salutation"]{
 }
 /* end embedded numbered list */
 
+/* capitalize paper's name */
+#preface i:first-of-type{
+	text-transform: uppercase;
+}
+
 /* to capitalize secret agent designation 7-DH */
 b{
 	text-transform: uppercase;
