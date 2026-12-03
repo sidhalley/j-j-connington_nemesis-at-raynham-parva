@@ -87,7 +87,7 @@ p[epub|type~="z3998:salutation"]{
 	text-transform: uppercase;
 }
 
-/* to format secret agent designation 7-DH */
+/* to format secret agent designation 7-DH and car number plate */
 b{
 	text-transform: uppercase;
 }
