@@ -56,16 +56,7 @@ figcaption{
 
 /* begin embedded numbered list */
 #chapter-20 ol{
-	counter-reset: ctnum;
 	list-style: none;
-}
-
-#chapter-20 ol li{
-	counter-increment: ctnum;
-}
-
-#chapter-20 ol li::before{
-	content: "“" counter(ctnum) ". ";
 }
 
 #chapter-20 ol li p{
