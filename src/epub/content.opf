@@ -43,11 +43,11 @@
 		<meta id="collection-1" property="belongs-to-collection">Sir Clinton Driffield</meta>
 		<meta property="collection-type" refines="#collection-1">series</meta>
 		<meta property="group-position" refines="#collection-1">5</meta>
-		<meta property="schema:abstract">Recently retired chief constable is drawn into the investigation of a sudden spate of murders as the ruthless head of a malevolent nebulous organization embroils his family.</meta>
+		<meta property="schema:abstract">A recently retired chief constable is drawn into the investigation of a sudden spate of murders as the ruthless head of a malevolent nebulous organization embroils his family.</meta>
 		<dc:description>
 			&lt;p&gt;Local police request assistance from recently retired chief constable &lt;a href="https://standardebooks.org/collections/sir-clinton-driffield"&gt;Sir Clinton Driffield&lt;/a&gt;, whose detailed review of the scenes convinces the police that a sudden spate of deaths are not accidents. Driffield is reluctantly drawn more deeply into the case. As he pieces together the evidence, especially that uncovered independently from the local police, he becomes alarmed at the extent his family has become embroiled. He faces profound moral and legal dilemmas as he realizes the evil intentions of the ruthless head of a malevolent nebulous organization.&lt;/p&gt;
 			&lt;p&gt;&lt;i&gt;Nemesis at Raynham Parva&lt;/i&gt; was first published in the U.K. and as &lt;i&gt;Grim Vengeance&lt;/i&gt; in the U.S. in 1929.&lt;/p&gt;
-			&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/j-j-connington"&gt;J. J. Connington&lt;/a&gt; notes in his preface that he relied upon a 1927 League of Nations paper. It is titled &lt;i&gt;Report of the Special Body of Experts on Traffic in Women and Children&lt;/i&gt;.&lt;/p&gt;
+			&lt;p&gt;&lt;a href="https://standardebooks.org/ebooks/j-j-connington"&gt;J. J. Connington&lt;/a&gt; notes in his preface that he relied upon a 1927 League of Nations paper. It is titled &lt;i&gt;Report of the Special Body of Experts on Traffic in Women and Children&lt;/i&gt;. Many details in the report have been incorporated into this book. Examples include the operations and organizational structure of traffickers, travel routes, using marriage to secure women and obscure the trafficker’s activities as well as limiting state protections for the wives in many countries. Several aliases are mentioned including “20-D.H.” which may have influenced naming Agent 7-DH in this work.&lt;/p&gt;
 		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://freeread.de/@RGLibrary/JJConnington/Novels/NemesisAtRaynhamParva.html</dc:source>
@@ -60,7 +60,7 @@
 		<link href="https://github.com/standardebooks/j-j-connington_nemesis-at-raynham-parva" refines="#vcs-repository" rel="schema:codeRepository"/>
 		<dc:creator id="author">J. J. Connington</dc:creator>
 		<meta property="file-as" refines="#author">Connington, J. J.</meta>
-		<link href="https://en.wikipedia.org/wiki/J.J._Connington" refines="#author" rel="schema:sameAs"/>
+		<link href="https://en.wikipedia.org/wiki/Alfred_Walter_Stewart" refines="#author" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/no90020738.html" refines="#author" rel="schema:sameAs"/>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
 		<meta property="role" refines="#author" scheme="marc:relators">wpr</meta>
@@ -73,7 +73,6 @@
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">Roy Glashan</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Glashan, Roy</meta>
-		<link href="https://freeread.de/" refines="#transcriber-2" rel="schema:url"/>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
 		<dc:contributor id="producer-1">Anonymous</dc:contributor>
 		<meta property="file-as" refines="#producer-1">Anonymous</meta>
